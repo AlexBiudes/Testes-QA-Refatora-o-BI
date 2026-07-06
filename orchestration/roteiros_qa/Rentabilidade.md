@@ -1,0 +1,181 @@
+# Roteiro de Validação de QA — Rentabilidade
+
+Esta tarefa detalha os pontos que a equipe de QA deve validar na nova tela do portal em comparação com o Power BI original.
+
+---
+## 🌐 1. Critérios Gerais de Validação (Aplica-se a todas as telas)
+- [ ] **Erros de Ortografia:** Revisar cuidadosamente todos os títulos, rótulos (labels), tooltips, cabeçalhos de tabelas e textos da tela em busca de erros de grafia.
+- [ ] **Coerência de UX/UI:** Verificar o alinhamento dos elementos, espaçamento, comportamento de botões de navegação globais e conformidade com o guia de estilo.
+- [ ] **Responsividade:** Garantir que a tela se ajusta corretamente a diferentes resoluções de tela.
+- [ ] **Estados de Carregamento:** Verificar se a tela apresenta spinners ou skeletons apropriados durante a carga inicial ou troca de filtros, sem quebras de layout.
+---
+## 🎯 2. Critérios Específicos da Página — Rentabilidade
+
+### 📋 A. Objetivo da Tela
+A página `Rentabilidade` tem como objetivo entregar análises sobre indicadores de negócio e monitoramento de performance.
+Ela responde a perguntas-chave de negócio, fornecendo visão gerencial e operacional sobre os dados.
+
+### 📊 B. Elementos e Gráficos a Validar (Apenas visuais nomeados)
+- [ ] Módulo/Gráfico: **Receita Bruta** (card)
+- [ ] Módulo/Gráfico: **Margem Bruta** (kpi)
+- [ ] Módulo/Gráfico: **Impostos Incidentes** (kpi)
+- [ ] Módulo/Gráfico: **Receita Líquida** (kpi)
+- [ ] Módulo/Gráfico: **Receita Bruta** (kpi)
+- [ ] Módulo/Gráfico: **Variação da Margem Bruta** (kpi)
+- [ ] Módulo/Gráfico: **Deduções da Receita** (card)
+- [ ] Módulo/Gráfico: **Custo** (card)
+- [ ] Módulo/Gráfico: **Margem Bruta** (card)
+- [ ] Módulo/Gráfico: **Variação de Impostos e Deduções** (kpi)
+- [ ] Módulo/Gráfico: **Variação da Receita Líquida** (kpi)
+- [ ] Módulo/Gráfico: **Variação da Receita Bruta** (kpi)
+- [ ] Módulo/Gráfico: **Receita Líquida** (card)
+- [ ] Módulo/Gráfico: **botao plano** (image)
+- [ ] Módulo/Gráfico: **Tabela_Custo** (tableEx)
+- [ ] Módulo/Gráfico: **Tabela_Impostos** (tableEx)
+- [ ] Módulo/Gráfico: **Tabela_MB** (tableEx)
+- [ ] Módulo/Gráfico: **Variação Por Operação** (tableEx)
+- [ ] Módulo/Gráfico: **Margem Bruta** (pivotTable)
+- [ ] Módulo/Gráfico: **botao tendencia** (image)
+- [ ] Módulo/Gráfico: **botao variacao** (image)
+
+### 🔍 C. Segmentadores e Filtros Específicos
+- [ ] Filtro: **Segmentador de Múltiplos** (Campo: `Múltiplos`)
+
+### 📈 D. Regras de Negócio e Métricas Críticas
+- [ ] Métrica: **CCusto_actual_month** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **MReceita_bruta** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **LLucro_liquido_ACU** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **CCusto_ACU_rentab** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_ebitda%_ACU** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **%Resultado_Op** — *rresultado_operacional, MReceita_bruta*
+- [ ] Métrica: **MargemBru** — *MMargem_bruta_actual_month, MReceita_Liquida_actual_month*
+- [ ] Métrica: **ccusto_video** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **deducoes_impostos** — *deducoes_impostos, MReceita_bruta*
+- [ ] Métrica: **dif_var_%receita_brutaACU_sinal** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **diferenca_variacao_margem_bruta%_ACU** — *receita_bruta_ACU, %margem_bruta*
+- [ ] Métrica: **variacao_ebitda_sinal** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **periodo_atual_mes_ano** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **deducoes_impostos_acu_kpi** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **TributosIncidentes_ACU** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **gastos_gerais$_LM** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **%gastos_gerais** — *gastos_gerais$, MReceita_bruta*
+- [ ] Métrica: **var_%Resultado_Op** — *%Resultado_Op_ACU*
+- [ ] Métrica: **variacao_lucro_liq_ACU** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **MMargem_Bruta** — *MMargem_bruta_actual_month_Rentab, MReceita_Liquida_actual_month*
+- [ ] Métrica: **variacao_resultado_operacional_sinal** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **mreceita_liquida_acu_LY_kpi** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_receita_bruta$** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **%lucro_liq** — *LLucro_liquido, MReceita_bruta*
+- [ ] Métrica: **variacao_%gastos_gerais_sinal** — *receita_bruta*
+- [ ] Métrica: **var_lucro_liq%_ACU_sinal** — *receita_bruta_acu*
+- [ ] Métrica: **MargemBru** — *MMargem_bruta_actual_month, MReceita_Liquida*
+- [ ] Métrica: **Mreceita_bruta_LM** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **%margem_bruta** — *MMargem_bruta_actual_month, MReceita_bruta*
+- [ ] Métrica: **variacao_ebitda$_ACU** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **%LLucro_liquido_acu** — *LLucro_liquido_ACU, MReceita_Bruta_ACU*
+- [ ] Métrica: **periodo_anterior_mes_ano** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **MMargem_Bruta_Acu_Rentab** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **%margem_bruta** — *MMargem_Bruta_ACU, MReceita_Bruta_ACU*
+- [ ] Métrica: **MMargem_bruta_ACU_LY_kpi** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **gastos_gerais_ACU_LY** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **%Resultado_Op_ACU** — *rresultado_operacional_ACU_LY, MReceita_bruta_acu_LY*
+- [ ] Métrica: **variacao_receita_bruta_ACU_LY** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **rresultado_operacional_ACU_LY** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **EEbitda_ACU** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_ebitda%** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_ebitda%_ACU_sinal** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **var_lucro_liq_sinal** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_gastos_gerais_ACU_sinal** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **Impostos Incidentes sobre a receita** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **var_lucro_liq_ACU_sinal** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **var_%Resultado_Op** — *%Resultado_Op*
+- [ ] Métrica: **empresa_selecionada_ou_grupo** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_resultado_operacional** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **deducoes_impostos** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_%gastos_gerais_ACU_sinal** — *receita_bruta_ACU*
+- [ ] Métrica: **diferenca_variacao_receita_bruta%** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **diferenca_variacao_receita_bruta%_ACU** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **receita_liq_video** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **var_%gastos_gerais** — *%gastos_gerais*
+- [ ] Métrica: **variacao_receita_bruta$_ACU** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **MReceita_Bruta_ACU** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **MReceita_Bruta_ACU_rentab** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_margem_bruta%** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **%margem_bruta** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **%Resultado_Op_ACU** — *rresultado_operacional_ACU, MReceita_Bruta_ACU*
+- [ ] Métrica: **gastos_gerais_video** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **deducoes_impostos_acu_LY_kpi** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_receita_bruta_sinal** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **MMargem_bruta_actual_month_Rentab** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_resultado_operacional_ACU** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **var_variacao_ebitda%** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **EEBITDA_actual_month** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_receita_brutaLM** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_margem_bruta$_ACU** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_ebitda%_LM** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **EEbitda_ACU_LY** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_gastos_gerais$_ACU** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **rresultado_operacionalLM** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **%margem_bruta** — *%margem_bruta*
+- [ ] Métrica: **%gastos_gerais** — *gastos_gerais_ACU, MReceita_Bruta_ACU*
+- [ ] Métrica: **var_variacao_ebitda%_ACU** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **dif_var_margem_brutaACU_sinal** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_ebitda$** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **%Resultado_Op** — *%Resultado_Op*
+- [ ] Métrica: **MMargem_brutaLM** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **TributosIncidentesLM** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_margem_video** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **diferenca_%LLucro_liquido_acu** — *%LLucro_liquido_acu*
+- [ ] Métrica: **%gastos_gerais** — *%gastos_gerais*
+- [ ] Métrica: **variacao_gastos_gerais_sinal** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **MReceita_Liquida_LM_rentab** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **var_%lucro_liq** — *%lucro_liq*
+- [ ] Métrica: **MMargem_Bruta_ACU** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **TributosIncidentes** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **MMargem_Bruta_acu_LY** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **var_%resultado_op** — *var_%Resultado_Op*
+- [ ] Métrica: **variacao_lucro_liq** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **LLucro_liquido_acu_LY** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_margem_bruta_sinal** — *receita_bruta, %margem_bruta*
+- [ ] Métrica: **LLucro_liquido** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **MReceita_Bruta_ACU_rentabilidade_LY** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **rresultado_operacional** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_ebitda%_sinal** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_custo** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **gastos_gerais_ACU** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **%lucro_liq** — *%lucro_liq*
+- [ ] Métrica: **%margemBruAcu** — *MMargem_Bruta_ACU, MReceita_Liquida_ACU*
+- [ ] Métrica: **variacao_gastos_gerais** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **MMargem_bruta_actual_month** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_ebitda_ACU_sinal** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **LLucro_liquidoLM** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **MReceita_bruta_acu_LY** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **MReceita_bruta_rentab** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **receita_bruta** — *Impostos Incidentes sobre a receita, MReceita_bruta_rentab*
+- [ ] Métrica: **gastos_gerais$** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **%LLucro_liquido_acu_LY** — *LLucro_liquido_acu_LY, MReceita_Bruta_Acumulada_LY*
+- [ ] Métrica: **MReceita_Liquida_ACU_kpi** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **receita_bruta** — *TributosIncidentes_ACU_rentab, MReceita_Bruta_ACU*
+- [ ] Métrica: **CCusto** — *CCusto_actual_month, MReceita_Liquida*
+- [ ] Métrica: **MReceita_Liquida_ACU** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **EEbitdaLM** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_receita_bruta_ACU** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_receita_liquida** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_resultado_operacional_ACU_sinal** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **TributosIncidentes_ACU_rentab** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_ebitda%_ACU_LY** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **rresultado_operacional_ACU** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **MMargem_Bruta_ACU_kpi** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **%margem_bruta_acu** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **variacao_receita_bruta** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **MReceita_Liquida_actual_month** — *Validar cálculo e exibição do valor.*
+- [ ] Métrica: **CCusto** — *CCusto_ACU, MReceita_Liquida_ACU*
+
+### 🗄️ E. Validação de Dados (BigQuery)
+- [ ] Tabela: `dlogo_cliente` ➔ ``bi-performance.BI_PROD.DLOGO_CLIENTE``
+- [ ] Tabela: `dcolaboradores` ➔ ``bi-performance.BI_PROD.DCOLABORADORES``
+- [ ] Tabela: `Medidas_balancetenew` ➔ ``bi-performance.BI_PROD.MEDIDAS_BALANCETENEW``
+- [ ] Tabela: `dCalendario` ➔ ``bi-performance.BI_PROD.DCALENDARIO``
+- [ ] Tabela: `d_clientes_time` ➔ ``bi-performance.BI_PROD.D_CLIENTES_TIME``
+- [ ] Tabela: `d_Plano_Depara` ➔ ``bi-performance.BI_PROD.D_PLANO_DEPARA``
+- [ ] Tabela: `custos_gastos` ➔ ``bi-performance.BI_PROD.CUSTOS_GASTOS``
